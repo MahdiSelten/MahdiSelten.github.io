@@ -1,69 +1,24 @@
-<!--<?php
-
-require 'vendor/autoload.php';
-
-use PHPMailer\PHPMailer\PHPMailer;
-use PHPMailer\PHPMailer\Exception;
-
-function sendEmail($to, $subject, $body) {
-    $mail = new PHPMailer(true);
-
-    try {
-        // Server settings
-        $mail->isSMTP();
-        $mail->Host       = getenv('SMTP_HOST');
-        $mail->SMTPAuth   = true;
-        $mail->Username   = getenv('SMTP_USER');
-        $mail->Password   = getenv('SMTP_PASS');
-        $mail->Port       = getenv('SMTP_PORT');
-
-        // Recipients
-        $mail->setFrom('mahdi.selten@gmail.com', 'Contact Form');
-        $mail->addAddress($to);
-
-        // Content
-        $mail->isHTML(false);
-        $mail->Subject = $subject;
-        $mail->Body    = $body;
-
-        $mail->send();
-
-        return 'Email sent successfully';
-    } catch (Exception $e) {
-        return 'Message could not be sent. Mailer Error: ' . $mail->ErrorInfo;
-    }
-}
-
-// Usage example
-$to = 'mahdi.maldoviche@email.com';
-$subject = 'Contact form';
-$body = 'This is the email body.';
-
-echo sendEmail($to, $subject, $body);
-?>-->
 <!DOCTYPE html>
 <html lang="en">
 <head>
     <meta charset="UTF-8">
     <meta http-equiv="X-UA-Compatible" content="IE=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Portfolio</title>
+    <title>Mehdi Selten | Data Science &amp; AI</title>
+    <meta name="description" content="Mehdi Selten, final-year AI and Data Science engineering student. Machine learning, computer vision and anomaly detection projects. Looking for a six-month end-of-studies internship from 8 February 2027 in France.">
+    <meta name="author" content="Mehdi Selten">
+    <meta property="og:type" content="website">
+    <meta property="og:title" content="Mehdi Selten | Data Science &amp; AI">
+    <meta property="og:description" content="AI and Data Science engineering student looking for a six-month end-of-studies internship from 8 February 2027 in France.">
+    <meta property="og:url" content="https://mahdi-selten.netlify.app/">
+    <meta property="og:image" content="https://mahdi-selten.netlify.app/img/photo.jpg">
+    <meta name="twitter:card" content="summary">
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Ccircle cx='32' cy='32' r='32' fill='%2327AE60'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-size='28' font-weight='700' text-anchor='middle' fill='%23fff'%3EMS%3C/text%3E%3C/svg%3E">
     <link rel="stylesheet" href="styles/styles.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" integrity="sha512-1ycn6IcaQQ40/MKBW2W4Rhis/DbILU74C1vSrLJxCq57o941Ym01SwNsOMqvEBFlcgUa6xLiPY/NS5R+E6ztJQ==" crossorigin="anonymous" referrerpolicy="no-referrer" />
     <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-    <script src="https://apis.google.com/js/api.js"></script>
-    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/emailjs-com@2.4.0/dist/email.min.js"></script>
-    <script
-    type="text/javascript"
-    src="https://cdn.jsdelivr.net/npm/@emailjs/browser@3/dist/email.min.js"
-  ></script>
-  <script type="text/javascript">
-    (function () {
-      emailjs.init("D23NRndc0fvVFCZR8");
-    })();
-  </script>
 
 </head>
 <body class="main-content">
@@ -83,24 +38,24 @@ echo sendEmail($to, $subject, $body);
             <div class="right-header">
                 <h1 class="name">
                     <span class="text-en">
-                        Hi, I'm <span>Mahdi Selten.</span><br>
-                        A Data Science and AI engineering student.
+                        Hi, I'm <span class="hl">Mehdi Selten.</span>
+                        <span class="role">A Data Science and AI engineering student.</span>
                     </span>
                     <span class="text-fr">
-                        Bonjour, je suis <span>Mahdi Selten.</span><br>
-                        Étudiant en ingénierie Data Science et Intelligence Artificielle.
+                        Bonjour, je suis <span class="hl">Mehdi Selten.</span>
+                        <span class="role">Étudiant en ingénierie Data Science et Intelligence Artificielle.</span>
                     </span>
                 </h1>
                 <p>
                     <span class="text-en">
-                        Final-year engineering student in AI and Data Science at EPI Sousse, currently on exchange at ESIEA Laval. I work across the full model lifecycle — data preparation, training, deployment and monitoring — with a particular interest in computer vision and anomaly detection. Looking for a six-month end-of-studies internship from February 2027, anywhere in France.
+                        Final-year engineering student in AI and Data Science at EPI Sousse, currently on exchange at ESIEA Laval. I work across the full model lifecycle (data preparation, training, deployment and monitoring), with a particular interest in computer vision and anomaly detection. Looking for a six-month end-of-studies internship starting 8 February 2027, anywhere in France.
                     </span>
                     <span class="text-fr">
-                        Étudiant en dernière année de cycle ingénieur en IA et Data Science à l'EPI Sousse, actuellement en échange à l'ESIEA de Laval. Je travaille sur le cycle complet d'un modèle — préparation des données, entraînement, déploiement et monitoring — avec un intérêt particulier pour la vision par ordinateur et la détection d'anomalies. Je recherche un stage de fin d'études de six mois à partir de février 2027, mobile partout en France.
+                        Étudiant en dernière année de cycle ingénieur en IA et Data Science à l'EPI Sousse, actuellement en échange à l'ESIEA de Laval. Je travaille sur le cycle complet d'un modèle (préparation des données, entraînement, déploiement et monitoring), avec un intérêt particulier pour la vision par ordinateur et la détection d'anomalies. Je recherche un stage de fin d'études de six mois à partir du 8 février 2027, mobile partout en France.
                     </span>
                 </p>
                 <div class="btn-con">
-                    <a href="docs/LatestCV.pdf" class="main-btn">
+                    <a href="docs/Selten_Mehdi_CV_EN.pdf" class="main-btn cv-link" data-en="docs/Selten_Mehdi_CV_EN.pdf" data-fr="docs/Selten_Mehdi_CV.pdf" download>
                         <span class="btn-text">CV</span>
                         <span class="btn-icon"><i class="fas fa-download"></i></span>
                     </a>
@@ -114,7 +69,8 @@ echo sendEmail($to, $subject, $body);
                 <h2>
                     <span class="text-en">About <span>me</span></span>
                     <span class="text-fr">À propos <span>de moi</span></span>
-                    <span class="bg-text">About me</span>
+                    <span class="bg-text text-en">About me</span>
+                    <span class="bg-text text-fr">À propos</span>
                 </h2>
             </div>
             
@@ -122,7 +78,7 @@ echo sendEmail($to, $subject, $body);
                     <h4></h4>
                     <p>
                         <span class="text-en">
-                            My work sits between modelling and production. My last internship covered a financial fraud detection system end to end, from preprocessing to deployment. Before that, I built a real-time face recognition pipeline in an industrial setting. Alongside my studies I explore architectures I find interesting — autoencoders for anomaly detection, U-Net and conditional GANs for image generation. Outside of that, tennis has been part of my daily routine for over fifteen years, as a competitive player and former federal coach.
+                            My work sits between modelling and production. My last internship covered a financial fraud detection system end to end, from preprocessing to deployment. Before that, I built a real-time face recognition pipeline in an industrial setting. Alongside my studies I explore architectures I find interesting: autoencoders for anomaly detection, U-Net and conditional GANs for image generation. Outside of that, tennis has been part of my daily routine for over fifteen years, as a competitive player and former federal coach.
                         </span>
                         <span class="text-fr">
                             Mon travail se situe entre la modélisation et la mise en production. Mon dernier stage portait sur un système de détection de fraude financière, du prétraitement jusqu'au déploiement. Auparavant, j'ai construit une chaîne de reconnaissance faciale temps réel en contexte industriel. En parallèle de mes études, j'explore les architectures qui m'intéressent : auto-encodeurs pour la détection d'anomalies, U-Net et GAN conditionnels pour la génération d'images. En dehors, le tennis fait partie de mon quotidien depuis plus de quinze ans, comme joueur en compétition et ancien entraîneur fédéral.
@@ -134,7 +90,7 @@ echo sendEmail($to, $subject, $body);
                     <div class="about-container">
             <div class="left-about">
                 <div class="btn-con">
-                    <a href="docs/LatestCV.pdf" class="main-btn">
+                    <a href="docs/Selten_Mehdi_CV_EN.pdf" class="main-btn cv-link" data-en="docs/Selten_Mehdi_CV_EN.pdf" data-fr="docs/Selten_Mehdi_CV.pdf" download>
                         <span class="btn-text">
                             <span class="text-en">CV</span>
                             <span class="text-fr">CV</span>
@@ -229,20 +185,24 @@ echo sendEmail($to, $subject, $body);
         <div class="tl-icon">
             <i class="fas fa-briefcase"></i>
         </div>
-        <p class="tl-duration">July 2026 - August 2026</p>
+        <p class="tl-duration"><span class="text-en">Jul – Aug 2026</span><span class="text-fr">Juil. – Août 2026</span></p>
         <h5>
-            <span class="text-en">Machine Learning Engineer — Internship</span>
-            <span class="text-fr">Ingénieur Machine Learning — Stage</span>
+            <span class="text-en">Machine Learning Engineer, Internship</span>
+            <span class="text-fr">Ingénieur Machine Learning, Stage</span>
             <span> - PROXYM</span>
         </h5>
         <p>
             <span class="text-en">
-                Financial fraud detection model with a full preprocessing and inference pipeline,
-                deployed both locally and on a hosted environment.
+                Financial fraud detection on highly imbalanced transactions using autoencoders.
+                Preprocessing and inference pipeline: validation by tracking the loss; decision threshold
+                set by tuning, arbitrated according to the cost of false positives and false negatives.
+                Two delivery modes: locally via containers and hosted on a platform.
             </span>
             <span class="text-fr">
-                Modèle de détection de fraude financière avec une pipeline complète de prétraitement
-                et d'inférence, déployée en local puis en hébergement.
+                Détection de fraude financière sur transactions fortement déséquilibrées, par auto-encodeurs.
+                Pipeline de pré-traitement et d'inférence : validation par suivi de la loss ; seuil de décision
+                fixé par tuning, arbitré selon le coût des faux positifs et des faux négatifs.
+                Deux modes de mise à disposition, en local via conteneurs et en hébergement sur une plateforme.
             </span>
         </p>
     </div>
@@ -251,7 +211,7 @@ echo sendEmail($to, $subject, $body);
         <div class="tl-icon">
             <i class="fas fa-graduation-cap"></i>
         </div>
-        <p class="tl-duration">2026 - 2027</p>
+        <p class="tl-duration">2026 – 2027</p>
         <h5>
             <span class="text-en">International Exchange</span>
             <span class="text-fr">Échange International</span>
@@ -271,21 +231,22 @@ echo sendEmail($to, $subject, $body);
         <div class="tl-icon">
             <i class="fas fa-briefcase"></i>
         </div>
-        <p class="tl-duration">July 2025 - August 2025</p>
+        <p class="tl-duration"><span class="text-en">Jul – Aug 2025</span><span class="text-fr">Juil. – Août 2025</span></p>
         <h5>
-            <span class="text-en">Industrial AI Engineer — Internship</span>
-            <span class="text-fr">Ingénieur IA Industrielle — Stage</span>
+            <span class="text-en">Industrial AI Engineer, Internship</span>
+            <span class="text-fr">Ingénieur IA Industrielle, Stage</span>
             <span> - LEONI</span>
         </h5>
         <p>
             <span class="text-en">
-                Real-time face recognition system built on MediaPipe and OpenCV using facial geometric
-                features and a logistic regression model, with an automated data collection pipeline.
+                Real-time face recognition (MediaPipe, OpenCV) based on geometric features and a logistic
+                regression; evaluated with metrics and under real-time conditions. Automated the data
+                collection pipeline, removing manual enrolment.
             </span>
             <span class="text-fr">
-                Système de reconnaissance faciale en temps réel basé sur MediaPipe et OpenCV, utilisant
-                des caractéristiques géométriques faciales et une régression logistique, avec une chaîne
-                automatisée de collecte de données.
+                Reconnaissance faciale en temps réel (MediaPipe, OpenCV), à partir de caractéristiques
+                géométriques et d'une régression logistique ; évaluation par métriques et en conditions
+                temps réel. Automatisation du pipeline de collecte des données, supprimant l'enrôlement manuel.
             </span>
         </p>
     </div>
@@ -294,10 +255,10 @@ echo sendEmail($to, $subject, $body);
         <div class="tl-icon">
             <i class="fas fa-graduation-cap"></i>
         </div>
-        <p class="tl-duration">2024 - 2027</p>
+        <p class="tl-duration">2024 – 2027</p>
         <h5>
-            <span class="text-en">Engineering Degree — AI &amp; Data Science</span>
-            <span class="text-fr">Cycle Ingénieur — IA &amp; Data Science</span>
+            <span class="text-en">Engineering Degree, AI &amp; Data Science</span>
+            <span class="text-fr">Cycle Ingénieur, IA &amp; Data Science</span>
             <span> - EPI Sousse</span>
         </h5>
         <p>
@@ -314,22 +275,23 @@ echo sendEmail($to, $subject, $body);
         <div class="tl-icon">
             <i class="fas fa-briefcase"></i>
         </div>
-        <p class="tl-duration">January 2024 - June 2024</p>
+        <p class="tl-duration"><span class="text-en">Jan – Jun 2024</span><span class="text-fr">Janv. – Juin 2024</span></p>
         <h5>
-            <span class="text-en">Full Stack &amp; AI Developer — Final Year Internship</span>
-            <span class="text-fr">Développeur Full Stack &amp; IA — Stage de fin d'études</span>
+            <span class="text-en">Full Stack &amp; Machine Learning Developer, Licence Final-Year Internship</span>
+            <span class="text-fr">Développeur Full Stack &amp; Machine Learning, Stage de fin d'études de licence</span>
             <span> - ISITCOM</span>
         </h5>
         <p>
             <span class="text-en">
-                Complete e-commerce platform built with ReactJS and Spring Boot, integrating two
-                Scikit-learn models (spam detection and product recommendation) exposed as FastAPI
-                micro-services, with JWT authentication.
+                Two models deployed for an online sales platform: content-based product recommendation
+                on Amazon data, and spam detection, exposed as FastAPI micro-services behind a REST API.
+                Platform built end to end with ReactJS and Spring Boot, with JWT authentication.
             </span>
             <span class="text-fr">
-                Plateforme de vente en ligne complète en ReactJS et Spring Boot, intégrant deux modèles
-                Scikit-learn (détection de spam et recommandation de produits) exposés en micro-services
-                FastAPI, avec authentification par tokens JWT.
+                Deux modèles déployés pour une plateforme de vente en ligne : recommandation de produits
+                fondée sur le contenu, sur données Amazon, et détection de spam, exposés en micro-services
+                FastAPI derrière une API REST. Plateforme développée de bout en bout avec ReactJS et
+                Spring Boot, authentification par jetons JWT.
             </span>
         </p>
     </div>
@@ -338,9 +300,9 @@ echo sendEmail($to, $subject, $body);
         <div class="tl-icon">
             <i class="fas fa-graduation-cap"></i>
         </div>
-        <p class="tl-duration">2021 - 2024</p>
+        <p class="tl-duration">2021 – 2024</p>
         <h5>
-            <span class="text-en">Bachelor in Computer Science</span>
+            <span class="text-en">Licence in Computer Science</span>
             <span class="text-fr">Licence en Sciences Informatiques</span>
             <span> - ISITCOM</span>
         </h5>
@@ -358,7 +320,7 @@ echo sendEmail($to, $subject, $body);
         <div class="tl-icon">
             <i class="fas fa-briefcase"></i>
         </div>
-        <p class="tl-duration">July 2023 - August 2023</p>
+        <p class="tl-duration"><span class="text-en">Jul – Aug 2023</span><span class="text-fr">Juil. – Août 2023</span></p>
         <h5>
             <span class="text-en">DevExpress XAF Development</span>
             <span class="text-fr">Développement DevExpress XAF</span>
@@ -378,7 +340,7 @@ echo sendEmail($to, $subject, $body);
         <div class="tl-icon">
             <i class="fas fa-briefcase"></i>
         </div>
-        <p class="tl-duration">August 2022 - September 2022</p>
+        <p class="tl-duration"><span class="text-en">Aug – Sep 2022</span><span class="text-fr">Août – Sept. 2022</span></p>
         <h5>
             <span class="text-en">Web Development</span>
             <span class="text-fr">Développement Web</span>
@@ -401,7 +363,7 @@ echo sendEmail($to, $subject, $body);
         <div class="tl-icon">
             <i class="fas fa-graduation-cap"></i>
         </div>
-        <p class="tl-duration">2020 - 2021</p>
+        <p class="tl-duration">2020 – 2021</p>
         <h5>
             <span class="text-en">Baccalaureate</span>
             <span class="text-fr">Baccalauréat</span>
@@ -454,19 +416,14 @@ echo sendEmail($to, $subject, $body);
     <div class="portfolios">
 
         <div class="portfolio-item">
-            <span class="src-badge">
-                <i class="fas fa-code"></i>
-                <span class="text-en">Source coming soon</span>
-                <span class="text-fr">Source à venir</span>
-            </span>
             <div class="image">
-                <img src="img/DataMan.PNG" alt="">
+                <div class="cover" aria-hidden="true"><i class="fas fa-stamp"></i></div>
                 <p>
                     <span class="text-en">
-                        Automated Wikipedia Search using agentic AI <br> ( Langraph )
+                        Digital seal for AI-generated content (AI Act, Article 50): cryptographic signature, watermarking and C2PA provenance <span class="tech">PyTorch</span>
                     </span>
                     <span class="text-fr">
-                        Recherche automatisée sur Wikipédia à l'aide d'une IA agentique <br> ( Langraph )
+                        Sceau numérique pour les contenus générés par IA (AI Act, article 50) : signature cryptographique, watermarking et provenance C2PA <span class="tech">PyTorch</span>
                     </span>
                 </p>
             </div>
@@ -485,13 +442,13 @@ echo sendEmail($to, $subject, $body);
                 <span class="text-fr">Source à venir</span>
             </span>
             <div class="image">
-                <img src="img/DataMan.PNG" alt="">
+                <div class="cover" aria-hidden="true"><i class="fab fa-wikipedia-w"></i></div>
                 <p>
                     <span class="text-en">
-                        Intrusion Detection System using a combination of AutoEncoders and classic RNN/CNN architectures <br> ( Tensorflow / Scikit-learn )
+                        Automated Wikipedia Search using agentic AI <span class="tech">LangGraph</span>
                     </span>
                     <span class="text-fr">
-                        Système de détection d'intrusion utilisant une combinaison d'Auto-Encodeurs et d'architectures RNN/CNN classiques <br> ( Tensorflow / Scikit-learn )
+                        Recherche automatisée sur Wikipédia à l'aide d'une IA agentique <span class="tech">LangGraph</span>
                     </span>
                 </p>
             </div>
@@ -510,13 +467,13 @@ echo sendEmail($to, $subject, $body);
                 <span class="text-fr">Source à venir</span>
             </span>
             <div class="image">
-                <img src="img/DataMan.PNG" alt="">
+                <div class="cover" aria-hidden="true"><i class="fas fa-network-wired"></i></div>
                 <p>
                     <span class="text-en">
-                        Network Anomaly Detection on synthetic traffic data using an Autoencoder architecture, exposed as a REST API <br> ( Scikit-learn / Tensorflow / FastAPI )
+                        Network Anomaly Detection on synthetic traffic data using an Autoencoder architecture, exposed as a REST API <span class="tech">Scikit-learn / Tensorflow / FastAPI</span>
                     </span>
                     <span class="text-fr">
-                        Détection d'anomalies réseau sur un jeu de données synthétique via une architecture Auto-Encodeur, exposée sous forme d'API REST <br> ( Scikit-learn / Tensorflow / FastAPI )
+                        Détection d'anomalies réseau sur un jeu de données synthétique via une architecture Auto-Encodeur, exposée sous forme d'API REST <span class="tech">Scikit-learn / Tensorflow / FastAPI</span>
                     </span>
                 </p>
             </div>
@@ -535,13 +492,13 @@ echo sendEmail($to, $subject, $body);
                 <span class="text-fr">Source à venir</span>
             </span>
             <div class="image">
-                <img src="img/DataMan.PNG" alt="">
+                <div class="cover" aria-hidden="true"><i class="fas fa-palette"></i></div>
                 <p>
                     <span class="text-en">
-                        Automatic Colorization of Grayscale Images with a U-Net (ResNet backbone), then experimented with a conditional GAN <br> ( PyTorch )
+                        Automatic Colorization of Grayscale Images with a U-Net (ResNet backbone), compared to a conditional GAN <span class="tech">PyTorch</span>
                     </span>
                     <span class="text-fr">
-                        Colorisation automatique d'images en niveaux de gris avec un U-Net (backbone ResNet), puis expérimentation avec un GAN conditionnel <br> ( PyTorch )
+                        Colorisation automatique d'images en niveaux de gris avec un U-Net (backbone ResNet), comparée à un GAN conditionnel <span class="tech">PyTorch</span>
                     </span>
                 </p>
             </div>
@@ -566,13 +523,13 @@ echo sendEmail($to, $subject, $body);
 
         <div class="portfolio-item">
             <div class="image">
-                <img src="img/DataMan.PNG" alt="">
+                <div class="cover" aria-hidden="true"><i class="fas fa-lightbulb"></i></div>
                 <p>
                     <span class="text-en">
-                        Simulation of automation of control of light and temperature using agentic AI (v2) <br> ( Langraph )
+                        Simulation of automation of control of light and temperature using agentic AI (v2) <span class="tech">LangGraph</span>
                     </span>
                     <span class="text-fr">
-                        Simulation de l'automatisation du contrôle de la lumière et de la température à l'aide d'une IA agentique (v2) <br> ( Langraph )
+                        Simulation de l'automatisation du contrôle de la lumière et de la température à l'aide d'une IA agentique (v2) <span class="tech">LangGraph</span>
                     </span>
                 </p>
             </div>
@@ -594,13 +551,13 @@ echo sendEmail($to, $subject, $body);
 
         <div class="portfolio-item">
             <div class="image">
-                <img src="img/DataMan.PNG" alt="">
+                <div class="cover" aria-hidden="true"><i class="fas fa-calculator"></i></div>
                 <p>
                     <span class="text-en">
-                        Simulation of a calculator through agentic AI <br> ( Langraph )
+                        Simulation of a calculator through agentic AI <span class="tech">LangGraph</span>
                     </span>
                     <span class="text-fr">
-                        Simulation d'une calculatrice via une IA agentique <br> ( Langraph )
+                        Simulation d'une calculatrice via une IA agentique <span class="tech">LangGraph</span>
                     </span>
                 </p>
             </div>
@@ -625,13 +582,13 @@ echo sendEmail($to, $subject, $body);
                 <span class="text-fr">Source à venir</span>
             </span>
             <div class="image">
-                <img src="img/DataMan.PNG" alt="">
+                <div class="cover" aria-hidden="true"><i class="fas fa-comment-dots"></i></div>
                 <p>
                     <span class="text-en">
-                        MovieVitrine ML & RNN models for review classification <br> ( Scikit-learn / Tensorflow )
+                        MovieVitrine ML & RNN models for review classification <span class="tech">Scikit-learn / Tensorflow</span>
                     </span>
                     <span class="text-fr">
-                        Modèles ML & RNN pour la classification d'avis MovieVitrine <br> ( Scikit-learn / Tensorflow )
+                        Modèles ML & RNN pour la classification d'avis MovieVitrine <span class="tech">Scikit-learn / Tensorflow</span>
                     </span>
                 </p>
             </div>
@@ -650,13 +607,13 @@ echo sendEmail($to, $subject, $body);
                 <span class="text-fr">Source à venir</span>
             </span>
             <div class="image">
-                <img src="img/DataMan.PNG" alt="">
+                <div class="cover" aria-hidden="true"><i class="fas fa-ban"></i></div>
                 <p>
                     <span class="text-en">
-                        MovieVitrine ML model for spam detection <br> ( Scikit-learn )
+                        MovieVitrine ML model for spam detection <span class="tech">Scikit-learn</span>
                     </span>
                     <span class="text-fr">
-                        Modèle ML MovieVitrine pour la détection de spam <br> ( Scikit-learn )
+                        Modèle ML MovieVitrine pour la détection de spam <span class="tech">Scikit-learn</span>
                     </span>
                 </p>
             </div>
@@ -675,13 +632,13 @@ echo sendEmail($to, $subject, $body);
                 <span class="text-fr">Source à venir</span>
             </span>
             <div class="image">
-                <img src="img/DataMan.PNG" alt="">
+                <div class="cover" aria-hidden="true"><i class="fas fa-ship"></i></div>
                 <p>
                     <span class="text-en">
-                        Titanic classification model (survived or not) <br> ( Scikit-learn )
+                        Titanic classification model (survived or not) <span class="tech">Scikit-learn</span>
                     </span>
                     <span class="text-fr">
-                        Modèle de classification Titanic (survie ou non) <br> ( Scikit-learn )
+                        Modèle de classification Titanic (survie ou non) <span class="tech">Scikit-learn</span>
                     </span>
                 </p>
             </div>
@@ -696,13 +653,13 @@ echo sendEmail($to, $subject, $body);
        
          <div class="portfolio-item">
     <div class="image">
-        <img src="img/DataMan.PNG" alt="">
+        <div class="cover" aria-hidden="true"><i class="fas fa-newspaper"></i></div>
         <p>
             <span class="text-en">
-                Fake News Model <br> ( Python for Machine Learning )
+                Fake News Model <span class="tech">Python for Machine Learning</span>
             </span>
             <span class="text-fr">
-                Modèle de détection de Fake News <br> ( Python pour le Machine Learning )
+                Modèle de détection de Fake News <span class="tech">Python pour le Machine Learning</span>
             </span>
         </p>
     </div>
@@ -721,13 +678,13 @@ echo sendEmail($to, $subject, $body);
 
 <div class="portfolio-item">
     <div class="image">
-        <img src="img/DataMan.PNG" alt="">
+        <div class="cover" aria-hidden="true"><i class="fas fa-credit-card"></i></div>
         <p>
             <span class="text-en">
-                Credit Card Fraud Model <br> ( Python for Machine Learning )
+                Credit Card Fraud Model <span class="tech">Python for Machine Learning</span>
             </span>
             <span class="text-fr">
-                Modèle de détection de fraude par carte bancaire <br> ( Python pour le Machine Learning )
+                Modèle de détection de fraude par carte bancaire <span class="tech">Python pour le Machine Learning</span>
             </span>
         </p>
     </div>
@@ -746,13 +703,13 @@ echo sendEmail($to, $subject, $body);
 
 <div class="portfolio-item">
     <div class="image">
-        <img src="img/DataMan.PNG" alt="">
+        <div class="cover" aria-hidden="true"><i class="fas fa-users"></i></div>
         <p>
             <span class="text-en">
-                Customer Segmentation Model <br> ( Python for Machine Learning )
+                Customer Segmentation Model <span class="tech">Python for Machine Learning</span>
             </span>
             <span class="text-fr">
-                Modèle de segmentation client <br> ( Python pour le Machine Learning )
+                Modèle de segmentation client <span class="tech">Python pour le Machine Learning</span>
             </span>
         </p>
     </div>
@@ -771,13 +728,13 @@ echo sendEmail($to, $subject, $body);
 
 <div class="portfolio-item">
     <div class="image">
-        <img src="img/DataMan.PNG" alt="">
+        <div class="cover" aria-hidden="true"><i class="fas fa-film"></i></div>
         <p>
             <span class="text-en">
-                Movie Recommendation Model <br> ( Python for Machine Learning )
+                Movie Recommendation Model <span class="tech">Python for Machine Learning</span>
             </span>
             <span class="text-fr">
-                Modèle de recommandation de films <br> ( Python pour le Machine Learning )
+                Modèle de recommandation de films <span class="tech">Python pour le Machine Learning</span>
             </span>
         </p>
     </div>
@@ -796,13 +753,13 @@ echo sendEmail($to, $subject, $body);
 
 <div class="portfolio-item">
     <div class="image">
-        <img src="img/DataMan.PNG" alt="">
+        <div class="cover" aria-hidden="true"><i class="fas fa-envelope"></i></div>
         <p>
             <span class="text-en">
-                Spam Mail Detection <br> ( Python for Machine Learning )
+                Spam Mail Detection <span class="tech">Python for Machine Learning</span>
             </span>
             <span class="text-fr">
-                Détection de mails indésirables (Spam) <br> ( Python pour le Machine Learning )
+                Détection de mails indésirables (Spam) <span class="tech">Python pour le Machine Learning</span>
             </span>
         </p>
     </div>
@@ -888,129 +845,129 @@ echo sendEmail($to, $subject, $body);
         </div>
 
         <div class="portfolio-item">
+            <span class="src-badge">
+                <i class="fas fa-code"></i>
+                <span class="text-en">Source coming soon</span>
+                <span class="text-fr">Source à venir</span>
+            </span>
             <div class="image">
-                <img src="img/Angu.PNG" alt="">
+                <div class="cover" aria-hidden="true"><i class="fas fa-ship"></i></div>
                 <p>
                     <span class="text-en">
-                        Titanic Survival Classification Model endpoints exposure and deployment <br> ( FastAPI )
+                        Titanic Survival Classification Model endpoints exposure and deployment <span class="tech">FastAPI</span>
                     </span>
                     <span class="text-fr">
-                        Exposition et déploiement des endpoints du modèle de classification de survie Titanic <br> ( FastAPI )
+                        Exposition et déploiement des endpoints du modèle de classification de survie Titanic <span class="tech">FastAPI</span>
                     </span>
                 </p>
             </div>
             <div class="hover-items">
                 <h3>
-                    <span class="text-en">Project Source</span>
-                    <span class="text-fr">Source du projet</span>
+                    <span class="text-en">Demo coming soon</span>
+                    <span class="text-fr">Démo à venir</span>
                 </h3>
-                <div class="icons">
-                    <a href="videos/Angular.mp4" class="icon">
-                        <i class="fab fa-youtube"></i>
-                    </a>
-                </div>
             </div>
         </div>
 
         <div class="portfolio-item">
+            <span class="src-badge">
+                <i class="fas fa-code"></i>
+                <span class="text-en">Source coming soon</span>
+                <span class="text-fr">Source à venir</span>
+            </span>
             <div class="image">
-                <img src="img/Angu.PNG" alt="">
+                <div class="cover" aria-hidden="true"><i class="fas fa-seedling"></i></div>
                 <p>
                     <span class="text-en">
-                        Iris Classification Model endpoints exposure and deployment <br> ( FastAPI )
+                        Iris Classification Model endpoints exposure and deployment <span class="tech">FastAPI</span>
                     </span>
                     <span class="text-fr">
-                        Exposition et déploiement des endpoints du modèle de classification Iris <br> ( FastAPI )
+                        Exposition et déploiement des endpoints du modèle de classification Iris <span class="tech">FastAPI</span>
                     </span>
                 </p>
             </div>
             <div class="hover-items">
                 <h3>
-                    <span class="text-en">Project Source</span>
-                    <span class="text-fr">Source du projet</span>
+                    <span class="text-en">Demo coming soon</span>
+                    <span class="text-fr">Démo à venir</span>
                 </h3>
-                <div class="icons">
-                    <a href="videos/Angular.mp4" class="icon">
-                        <i class="fab fa-youtube"></i>
-                    </a>
-                </div>
             </div>
         </div>
 
         
 
         <div class="portfolio-item">
+            <span class="src-badge">
+                <i class="fas fa-code"></i>
+                <span class="text-en">Source coming soon</span>
+                <span class="text-fr">Source à venir</span>
+            </span>
             <div class="image">
-                <img src="img/Angu.PNG" alt="">
+                <div class="cover" aria-hidden="true"><i class="fas fa-server"></i></div>
                 <p>
                     <span class="text-en">
-                        IntelliCommerce, E-Commerce back-end architecture, development and security <br> ( Spring / Spring Boot )
+                        IntelliCommerce, E-Commerce back-end architecture, development and security <span class="tech">Spring / Spring Boot</span>
                     </span>
                     <span class="text-fr">
-                        IntelliCommerce, architecture back-end, développement et sécurité e-commerce <br> ( Spring / Spring Boot )
+                        IntelliCommerce, architecture back-end, développement et sécurité e-commerce <span class="tech">Spring / Spring Boot</span>
                     </span>
                 </p>
             </div>
             <div class="hover-items">
                 <h3>
-                    <span class="text-en">Project Source</span>
-                    <span class="text-fr">Source du projet</span>
+                    <span class="text-en">Demo coming soon</span>
+                    <span class="text-fr">Démo à venir</span>
                 </h3>
-                <div class="icons">
-                    <a href="videos/Angular.mp4" class="icon">
-                        <i class="fab fa-youtube"></i>
-                    </a>
-                </div>
             </div>
         </div>
 
         <div class="portfolio-item">
+            <span class="src-badge">
+                <i class="fas fa-code"></i>
+                <span class="text-en">Source coming soon</span>
+                <span class="text-fr">Source à venir</span>
+            </span>
             <div class="image">
-                <img src="img/Angu.PNG" alt="">
+                <div class="cover" aria-hidden="true"><i class="fab fa-react"></i></div>
                 <p>
                     <span class="text-en">
-                        IntelliCommerce, E-Commerce front-end web application <br> ( React.js )
+                        IntelliCommerce, E-Commerce front-end web application <span class="tech">React.js</span>
                     </span>
                     <span class="text-fr">
-                        IntelliCommerce, application web front-end e-commerce <br> ( React.js )
+                        IntelliCommerce, application web front-end e-commerce <span class="tech">React.js</span>
                     </span>
                 </p>
             </div>
             <div class="hover-items">
                 <h3>
-                    <span class="text-en">Project Source</span>
-                    <span class="text-fr">Source du projet</span>
+                    <span class="text-en">Demo coming soon</span>
+                    <span class="text-fr">Démo à venir</span>
                 </h3>
-                <div class="icons">
-                    <a href="videos/Angular.mp4" class="icon">
-                        <i class="fab fa-youtube"></i>
-                    </a>
-                </div>
             </div>
         </div>
 
         <div class="portfolio-item">
+            <span class="src-badge">
+                <i class="fas fa-code"></i>
+                <span class="text-en">Source coming soon</span>
+                <span class="text-fr">Source à venir</span>
+            </span>
             <div class="image">
-                <img src="img/Angu.PNG" alt="">
+                <div class="cover" aria-hidden="true"><i class="fas fa-cubes"></i></div>
                 <p>
                     <span class="text-en">
-                        IntelliCommerce, E-Commerce AI micro-services exposure and deployment <br> ( Spring Boot / FastAPI )
+                        IntelliCommerce, E-Commerce AI micro-services exposure and deployment <span class="tech">Spring Boot / FastAPI</span>
                     </span>
                     <span class="text-fr">
-                        IntelliCommerce, exposition et déploiement de micro-services IA e-commerce <br> ( Spring Boot / FastAPI )
+                        IntelliCommerce, exposition et déploiement de micro-services IA e-commerce <span class="tech">Spring Boot / FastAPI</span>
                     </span>
                 </p>
             </div>
             <div class="hover-items">
                 <h3>
-                    <span class="text-en">Project Source</span>
-                    <span class="text-fr">Source du projet</span>
+                    <span class="text-en">Demo coming soon</span>
+                    <span class="text-fr">Démo à venir</span>
                 </h3>
-                <div class="icons">
-                    <a href="videos/Angular.mp4" class="icon">
-                        <i class="fab fa-youtube"></i>
-                    </a>
-                </div>
             </div>
         </div>
 
@@ -1019,10 +976,10 @@ echo sendEmail($to, $subject, $body);
                 <img src="img/JavaP.PNG" alt="">
                 <p>
                     <span class="text-en">
-                        Dynamic web project <br> ( Spring Boot )
+                        Dynamic web project <span class="tech">Spring Boot</span>
                     </span>
                     <span class="text-fr">
-                        Projet web dynamique <br> ( Spring Boot )
+                        Projet web dynamique <span class="tech">Spring Boot</span>
                     </span>
                 </p>
             </div>
@@ -1061,8 +1018,8 @@ echo sendEmail($to, $subject, $body);
             <div class="image">
                 <img src="img/ARP.PNG" alt="">
                 <p>
-                    <span class="text-en">Augmented Reality <br> ( Unity )</span>
-                    <span class="text-fr">Réalité augmentée <br> ( Unity )</span>
+                    <span class="text-en">Augmented Reality <span class="tech">Unity</span></span>
+                    <span class="text-fr">Réalité augmentée <span class="tech">Unity</span></span>
                 </p>
             </div>
             <div class="hover-items">
@@ -1082,8 +1039,8 @@ echo sendEmail($to, $subject, $body);
             <div class="image">
                 <img src="img/GlowingP.PNG" alt="">
                 <p>
-                    <span class="text-en">Glowing Pong <br> ( Unity )</span>
-                    <span class="text-fr">Glowing Pong <br> ( Unity )</span>
+                    <span class="text-en">Glowing Pong <span class="tech">Unity</span></span>
+                    <span class="text-fr">Glowing Pong <span class="tech">Unity</span></span>
                 </p>
             </div>
             <div class="hover-items">
@@ -1103,8 +1060,8 @@ echo sendEmail($to, $subject, $body);
             <div class="image">
                 <img src="img/SRunner.PNG" alt="">
                 <p>
-                    <span class="text-en">Shadow Runner <br> ( Unity )</span>
-                    <span class="text-fr">Shadow Runner <br> ( Unity )</span>
+                    <span class="text-en">Shadow Runner <span class="tech">Unity</span></span>
+                    <span class="text-fr">Shadow Runner <span class="tech">Unity</span></span>
                 </p>
             </div>
             <div class="hover-items">
@@ -1124,8 +1081,8 @@ echo sendEmail($to, $subject, $body);
             <div class="image">
                 <img src="img/TD.PNG" alt="">
                 <p>
-                    <span class="text-en">Tower Defense <br> ( Unity )</span>
-                    <span class="text-fr">Tower Defense <br> ( Unity )</span>
+                    <span class="text-en">Tower Defense <span class="tech">Unity</span></span>
+                    <span class="text-fr">Tower Defense <span class="tech">Unity</span></span>
                 </p>
             </div>
             <div class="hover-items">
@@ -1150,8 +1107,8 @@ echo sendEmail($to, $subject, $body);
             <div class="image">
                 <img src="img/Anotherone.PNG" alt="">
                 <p>
-                    <span class="text-en">3D Modelling <br> ( Blender )</span>
-                    <span class="text-fr">Modélisation 3D <br> ( Blender )</span>
+                    <span class="text-en">3D Modelling <span class="tech">Blender</span></span>
+                    <span class="text-fr">Modélisation 3D <span class="tech">Blender</span></span>
                 </p>
             </div>
             <div class="hover-items">
@@ -1192,7 +1149,7 @@ echo sendEmail($to, $subject, $body);
             <div class="blogs">
 
                 <div class="blog">
-                    <img src="img/MLE.jpg" alt="">
+                    <img src="img/MLE.png" alt="">
                     <div class="blog-text">
                         <h4>
                             <span class="text-en">Exploratory Data Analysis</span>
@@ -1313,7 +1270,7 @@ echo sendEmail($to, $subject, $body);
                         <a href="https://www.facebook.com/mahdi.selten" target="_blank">
                             <i class="fab fa-facebook-f"></i>
                         </a>
-                        <a href="https://www.linkedin.com/in/mahdi-selten-55a766258/" target="_blank">
+                        <a href="https://www.linkedin.com/in/mehdi-selten-55a766258/" target="_blank">
                             <i class="fab fa-linkedin"></i>
                         </a>
                     </div>
@@ -1386,17 +1343,6 @@ echo sendEmail($to, $subject, $body);
                         <span class="text-fr">Jeux vidéo</span>
                     </p>
                 </div>
-                <div class="hover-items">
-                    <h3>
-                        <span class="text-en">Project Source</span>
-                        <span class="text-fr">Source du projet</span>
-                    </h3>
-                    <div class="icons">
-                        <a href="videos/SecGtaV.mp4" class="icon">
-                            <i class="fab fa-youtube"></i>
-                        </a>
-                    </div>
-                </div>
             </div>
 
             <div class="portfolio-item">
@@ -1449,6 +1395,44 @@ echo sendEmail($to, $subject, $body);
                 <br><br>
 
                 <div class="timeline" style="display: flex; flex-direction: column;">
+
+                    <div class="timeline-item">
+                        <div class="tl-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <p class="tl-duration">19/11/2026</p>
+                        <h5>
+                            <span class="text-en">Design <span>Refresh</span></span>
+                            <span class="text-fr">Refonte <span>visuelle</span></span>
+                        </h5>
+                        <p>
+                            <span class="text-en">
+                                Cleaner layout: project cards with icons and tech tags, four-column key figures, labelled side navigation, redesigned hero, language switch and updates page, better mobile and light-mode rendering.
+                            </span>
+                            <span class="text-fr">
+                                Mise en page plus claire : cartes de projets avec icônes et tags techniques, chiffres clés sur une ligne, navigation latérale avec libellés, en-tête, sélecteur de langue et page des mises à jour repensés, meilleur rendu sur mobile et en mode clair.
+                            </span>
+                        </p>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="tl-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <p class="tl-duration">19/11/2026</p>
+                        <h5>
+                            <span class="text-en">Portfolio <span>Update</span></span>
+                            <span class="text-fr">Mise à jour du <span>Portfolio</span></span>
+                        </h5>
+                        <p>
+                            <span class="text-en">
+                                Fixed navigation between sections, removed the pop-up on load and unused scripts, fixed broken links and added page metadata (title, description, link preview).
+                            </span>
+                            <span class="text-fr">
+                                Correction de la navigation entre les sections, suppression de la fenêtre au chargement et des scripts inutilisés, correction des liens cassés et ajout des métadonnées de la page (titre, description, aperçu de lien).
+                            </span>
+                        </p>
+                    </div>
 
                     <div class="timeline-item">
                         <div class="tl-icon">
@@ -1539,6 +1523,44 @@ echo sendEmail($to, $subject, $body);
                 <br><br>
 
                 <div class="timeline">
+
+                    <div class="timeline-item">
+                        <div class="tl-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <p class="tl-duration">19/11/2026</p>
+                        <h5>
+                            <span class="text-en">CV <span>Updated</span></span>
+                            <span class="text-fr">CV <span>mis à jour</span></span>
+                        </h5>
+                        <p>
+                            <span class="text-en">
+                                New CV available for download, in English and in French (the button follows the selected language).
+                            </span>
+                            <span class="text-fr">
+                                Nouveau CV disponible en téléchargement, en français et en anglais (le bouton suit la langue choisie).
+                            </span>
+                        </p>
+                    </div>
+
+                    <div class="timeline-item">
+                        <div class="tl-icon">
+                            <i class="fas fa-briefcase"></i>
+                        </div>
+                        <p class="tl-duration">19/11/2026</p>
+                        <h5>
+                            <span class="text-en">Project Added <span>Digital Seal</span></span>
+                            <span class="text-fr">Projet ajouté <span>Sceau numérique</span></span>
+                        </h5>
+                        <p>
+                            <span class="text-en">
+                                Added the Digital Seal project (AI Act, Article 50). Name harmonised to Mehdi Selten, internship and education entries aligned with the CV. Removed the intrusion detection card, a duplicate of Network Anomaly Detection.
+                            </span>
+                            <span class="text-fr">
+                                Ajout du projet Sceau numérique (AI Act, article 50). Nom harmonisé en Mehdi Selten, stages et formation alignés sur le CV. Retrait de la carte détection d'intrusion, doublon de la détection d'anomalies réseau.
+                            </span>
+                        </p>
+                    </div>
 
                     <div class="timeline-item">
                         <div class="tl-icon">
@@ -1652,31 +1674,31 @@ echo sendEmail($to, $subject, $body);
 
     </main>
 
-    <div class="controls">
-        <div class="control active-btn" data-id="home" >
+    <nav class="controls" aria-label="Sections">
+        <div class="control active-btn" data-id="home" data-en="Home" data-fr="Accueil" role="button" tabindex="0" aria-label="Home">
             <i class="fas fa-home"></i>
         </div>
-        <div class="control" data-id="about">
+        <div class="control" data-id="about" data-en="About" data-fr="À propos" role="button" tabindex="0" aria-label="About">
             <i class="fas fa-user"></i>
         </div>
-        <div class="control" data-id="portfolio">
+        <div class="control" data-id="portfolio" data-en="Portfolio" data-fr="Portfolio" role="button" tabindex="0" aria-label="Portfolio">
             <i class="fas fa-briefcase"></i>
         </div>
-        <div class="control" data-id="Passions">
-            <i class="fas fa-lungs"></i>
+        <div class="control" data-id="Passions" data-en="Passion" data-fr="Passion" role="button" tabindex="0" aria-label="Passion">
+            <i class="fas fa-heart"></i>
         </div>
-        <div class="control" data-id="blogs">
-            <i class="far fa-newspaper"></i>
+        <div class="control" data-id="blogs" data-en="Goals" data-fr="Objectifs" role="button" tabindex="0" aria-label="Goals">
+            <i class="fas fa-bullseye"></i>
         </div>
-        <div class="control" data-id="contact">
-            <i class="fas fa-envelope-open"></i>
+        <div class="control" data-id="contact" data-en="Contact" data-fr="Contact" role="button" tabindex="0" aria-label="Contact">
+            <i class="fas fa-envelope"></i>
         </div>
-        <div class="control" data-id="updates">
-            <i class="fas fa-upload"></i>
+        <div class="control" data-id="updates" data-en="Updates" data-fr="Mises à jour" role="button" tabindex="0" aria-label="Updates">
+            <i class="fas fa-history"></i>
         </div>
-    </div>
-    
-    <div class="theme-btn">
+    </nav>
+
+    <div class="theme-btn" role="button" tabindex="0" aria-label="Toggle light / dark theme">
         <i class="fas fa-adjust"></i>
     </div>
     <script src="app.js"></script>
@@ -1696,6 +1718,10 @@ function setLanguage(lang) {
         document.querySelectorAll(".text-fr").forEach(el => el.style.display = "block");
     }
 
+    document.documentElement.lang = lang;
+    document.querySelectorAll(".cv-link").forEach(a => a.setAttribute("href", a.dataset[lang]));
+    document.querySelectorAll(".controls .control").forEach(c => c.setAttribute("aria-label", c.dataset[lang]));
+
     // Button state
     langButtons.forEach(btn => btn.classList.remove("active"));
     document.getElementById(`lang-${lang}`).classList.add("active");
@@ -1713,17 +1739,5 @@ const savedLang = localStorage.getItem("language") || "en";
 setLanguage(savedLang);
 
 
-window.addEventListener("load", () => {
-    alert(
-        "ENGLISH:\nWe are adding French language support in addition to English, along with refinements and corrections.\n" +
-        "Some minor bugs may appear while browsing the portfolio.\n" +
-        "Also, some projects and content currently lack source code or references; these will be added along the way.\n" +
-        "Thank you for your understanding!\n\n" +
-        "FRANÇAIS:\nNous ajoutons le support de la langue française en plus de l'anglais, ainsi que des améliorations et des corrections.\n" +
-        "Quelques bugs mineurs peuvent apparaître lors de la navigation dans le portfolio.\n" +
-        "De plus, certains projets et contenus n'ont pas encore de code source ou de références ; ils seront ajoutés au fur et à mesure.\n" +
-        "Merci de votre compréhension !"
-    );
-});
 </script>
 </html>
